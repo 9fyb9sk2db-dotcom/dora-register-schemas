@@ -1,0 +1,29 @@
+{
+  "name": "dora-register-schemas",
+  "version": "1.0.0",
+  "description": "Official DORA ITS 2024/2956 JSON schemas and CSV header templates for EU Digital Operational Resilience Act Registers of Information.",
+  "main": "schemas/dora-register.json",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/9fyb9sk2db-dotcom/dora-register-schemas.git"
+  },
+  "keywords": [
+    "dora",
+    "dora-compliance",
+    "dora-regulation",
+    "eu-regulation",
+    "regtech",
+    "fintech",
+    "json-schema",
+    "register-of-information",
+    "its-2024-2956",
+    "gleif",
+    "lei"
+  ],
+  "author": "DORA Workbench (https://doraworkbench.com)",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://doraworkbench.com/try"
+  },
+  "homepage": "https://doraworkbench.com"
+}
