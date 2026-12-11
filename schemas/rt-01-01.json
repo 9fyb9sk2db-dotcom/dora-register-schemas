@@ -1,0 +1,58 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://doraworkbench.com/schemas/dora/rt-01-01.json",
+  "title": "DORA RT.01.01 \u2014 Financial Entity Information",
+  "description": "Schema for DORA ITS 2024/2956 Register of Information Template RT.01.01 (Financial Entity Information).",
+  "type": "object",
+  "required": [
+    "entityName",
+    "lei":
+    "entityType",
+    "country"
+  ],
+  "properties": {
+    "entityName": {
+      "type": "string",
+      "title": "Entity Legal Name",
+      "description": "Full registered corporate name of the financial entity (Field 0010).",
+      "minLength": 1
+    },
+    "lei": {
+      "type": "string",
+      "title": "Legal Entity Identifier (LEI)",
+      "description": "20-character ISO 17442 Legal Entity Identifier (Field 0020).",
+      "pattern": "^[A-Z0-9]{18}[0-9]{2}$"
+    },
+    "entityType": {
+      "type": "string",
+      "title": "Entity Type",
+      "description": "Category of financial entity under Article 2(1) of DORA (Field 0030).",
+      "enum": [
+        "Credit institution",
+        "Payment institution",
+        "Investment firm",
+        "Insurance undertaking",
+        "E-money institution",
+        "Crypto-asset service provider",
+        "Other financial entity"
+      ]
+    },
+    "country": {
+      "type": "string",
+      "title": "Country of Incorporation",
+      "description": "ISO 3166-1 alpha-2 two-letter country code (Field 0040).",
+      "pattern": "^[A-Z]{2}$"
+    },
+    "parentEntityName": {
+      "type": "string",
+      "title": "Ultimate Parent Entity Name",
+      "description": "Corporate name of the ultimate parent undertaking (Field 0050)."
+    },
+    "parentLei": {
+      "type": "string",
+      "title": "Ultimate Parent LEI",
+      "description": "20-character LEI of the ultimate parent undertaking (Field 0060).",
+      "pattern": "^[A-Z0-9]{18}[0-9]{2}$"
+    }
+  }
+}
