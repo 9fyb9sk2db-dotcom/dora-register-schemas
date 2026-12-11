@@ -1,0 +1,35 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://doraworkbench.com/schemas/dora/register.json",
+  "title": "DORA ITS 2024/2956 Complete Register of Information",
+  "description": "Container schema for financial entity registers, contracts, and third-party ICT service provider rosters under EU DORA Regulation (EU) 2022/2554.",
+  "type": "object",
+  "required": [
+    "entities",
+    "contracts",
+    "providers"
+  ],
+  "properties": {
+    "entities": {
+      "type": "array",
+      "title": "RT.01.01 Entities",
+      "items": {
+        "$ref": "rt-01-01.json"
+      }
+    },
+    "contracts": {
+      "type": "array",
+      "title": "RT.02.01 Contractual Arrangements",
+      "items": {
+        "$ref": "rt-02-01.json"
+      }
+    },
+    "providers": {
+      "type": "array",
+      "title": "RT.02.02 ICT Providers",
+      "items": {
+        "$ref": "rt-02-02.json"
+      }
+    }
+  }
+}
