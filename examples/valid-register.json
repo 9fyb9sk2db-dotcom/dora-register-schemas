@@ -1,0 +1,34 @@
+{
+  "entities": [
+    {
+      "entityName": "Acme Payments Europe Ltd",
+      "lei": "5493006MHB84DD0ZWV18",
+      "entityType": "Payment institution",
+      "country": "IE",
+      "parentEntityName": "Acme Global Holdings SE",
+      "parentLei": "5493000P9M2K8Q7VXZ34"
+    }
+  ],
+  "contracts": [
+    {
+      "contractReference": "CTR-AWS-2024",
+      "providerLei": "5493000IBP32UQZ0KL24",
+      "providerName": "Amazon Web Services EMEA SARL",
+      "serviceType": "S01 Cloud - IaaS",
+      "criticalFunction": "Yes",
+      "startDate": "2024-01-15",
+      "endDate": "2027-01-14",
+      "noticePeriodDays": 90,
+      "governingLaw": "LU"
+    }
+  ],
+  "providers": [
+    {
+      "providerLei": "5493000IBP32UQZ0KL24",
+      "providerName": "Amazon Web Services EMEA SARL",
+      "country": "LU",
+      "parentEntityName": "Amazon.com Inc",
+      "parentLei": "549300V6R0Z2G3A8P189"
+    }
+  ]
+}
