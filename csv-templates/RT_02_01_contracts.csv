@@ -1,0 +1,4 @@
+Contract reference,ICT provider LEI,Provider name,Type of ICT service,Supports critical function,Contract start date,Contract end date,Notice period (days),Governing law
+CNT-2024-001,5493000IBP32UQZ0KL24,Amazon Web Services EMEA SARL,S01 Cloud - IaaS,Yes,2024-01-15,2027-01-14,90,LU
+CNT-2024-002,5493008P4Q5R6S7T8U12,Microsoft Ireland Operations Ltd,S03 Cloud - SaaS,Yes,2023-06-01,2026-05-31,60,IE
+CNT-2024-003,5493001A2B3C4D5E6F78,Salesforce.com Inc,S03 Cloud - SaaS,No,2023-09-01,2025-08-31,30,IE
