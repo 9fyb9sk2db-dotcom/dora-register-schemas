@@ -1,0 +1,83 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://doraworkbench.com/schemas/dora/rt-02-01.json",
+  "title": "DORA RT.02.01 \u2014 Contractual Arrangements",
+  "description": "Schema for DORA ITS 2024/2956 Register of Information Template RT.02.01 (Contractual Arrangements with ICT Third-Party Service Providers).",
+  "type": "object",
+  "required": [
+    "contractReference",
+    "providerLei",
+    "serviceType",
+    "criticalFunction",
+    "startDate"
+  ],
+  "properties": {
+    "contractReference": {
+      "type": "string",
+      "title": "Contract Reference Number",
+      "description": "Unique identifier for the contractual arrangement assigned by the financial entity (Field 0010).",
+      "minLength": 1
+    },
+    "providerLei": {
+      "type": "string",
+      "title": "ICT Provider LEI",
+      "description": "20-character ISO 17442 LEI of the direct ICT service provider (Field 0020).",
+      "pattern": "^[A-Z0-9]{18}[0-9]{2}$"
+    },
+    "providerName": {
+      "type": "string",
+      "title": "ICT Provider Legal Name",
+      "description": "Full legal name of the ICT service provider (Field 0030)."
+    },
+    "serviceType": {
+      "type": "string",
+      "title": "Type of ICT Service",
+      "description": "Classification of ICT service provided under the contract (Field 0040).",
+      "enum": [
+        "S01 Cloud - IaaS",
+        "S02 Cloud - PaaS",
+        "S03 Cloud - SaaS",
+        "S04 Data analytics",
+        "S05 Hosting / co-location",
+        "S06 Network infrastructure",
+        "S07 Software maintenance",
+        "S08 Payment processing",
+        "S09 Security services",
+        "S10 Other ICT services"
+      ]
+    },
+    "criticalFunction": {
+      "type": "string",
+      "title": "Supports Critical or Important Function",
+      "description": "Indicates whether the ICT service supports a critical or important function under Article 3(22) (Field 0050).",
+      "enum": [
+        "Yes",
+        "No"
+      ]
+    },
+    "startDate": {
+      "type": "string",
+      "title": "Contract Start Date",
+      "description": "Effective start date in ISO 8601 (YYYY-MM-DD) format (Field 0060).",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "endDate": {
+      "type": "string",
+      "title": "Contract End Date",
+      "description": "Expiry or renewal date in ISO 8601 (YYYY-MM-DD) format (Field 0070).",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "noticePeriodDays": {
+      "type": "integer",
+      "title": "Notice Period (Days)",
+      "description": "Contractual notice period in days for termination (Field 0080).",
+      "minimum": 0
+    },
+    "governingLaw": {
+      "type": "string",
+      "title": "Governing Law Country Code",
+      "description": "ISO 3166-1 alpha-2 country code of the governing jurisdiction (Field 0090).",
+      "pattern": "^[A-Z]{2}$"
+    }
+  }
+}
